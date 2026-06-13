@@ -1,0 +1,120 @@
+name: vani
+description: "Vani — Voice-Aware Mantra & Shlok Counter App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Storage
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  shared_preferences: ^2.2.0
+
+  # State management
+  flutter_riverpod: ^2.5.0
+  riverpod_annotation: ^2.3.0
+
+  # Audio
+  just_audio: ^0.9.36
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Notifications
+  flutter_local_notifications: ^17.0.0
+
+  # Wake lock
+  wakelock_plus: ^1.1.4
+
+  # String matching (Jaro-Winkler)
+  string_similarity: ^2.1.1
+
+  # UUID generation
+  uuid: ^4.4.0
+
+  # i18n
+  intl: ^0.19.0
+
+  # URL launcher (for privacy policy)
+  url_launcher: ^6.2.0
+
+  # Speech recognition (Android SpeechRecognizer — offline capable)
+  speech_to_text: ^7.0.0
+
+  # Background foreground service (keeps session alive with screen off)
+  flutter_foreground_task: ^8.0.0
+
+  # Battery info (for low-battery warning)
+  battery_plus: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.0
+  riverpod_generator: ^2.4.0
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.5
+
+# ── App Icon configuration (flutter_launcher_icons) ─────────────────────────
+flutter_launcher_icons:
+  android: true
+  ios: false                          # iOS not targeted in v1
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#B8621A" # Saffron — shown on Android 8+ home screens
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: false
+
+# ── Splash Screen configuration (flutter_native_splash) ─────────────────────
+flutter_native_splash:
+  color: "#FDFAF5"                    # Warm cream — matches AppColors.bgCream
+  image: assets/images/splash_logo.png
+  color_dark: "#FDFAF5"
+  image_dark: assets/images/splash_logo.png
+  android_12:
+    image: assets/images/splash_logo.png
+    color: "#FDFAF5"
+    icon_background_color: "#FDFAF5"
+  android: true
+  ios: false
+  web: false
+  fullscreen: false
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/
+    - assets/images/
+
+  fonts:
+    - family: NotoSerifDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSerifDevanagari-Regular.ttf
+        - asset: assets/fonts/NotoSerifDevanagari-Bold.ttf
+          weight: 700
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/NotoSans-Light.ttf
+          weight: 300
+        - asset: assets/fonts/NotoSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/NotoSans-Bold.ttf
+          weight: 700
